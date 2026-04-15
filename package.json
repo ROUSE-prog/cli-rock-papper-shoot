@@ -1,0 +1,18 @@
+{
+  "name": "cli-rock-papper-shoot",
+  "version": "1.0.0",
+  "description": "Rock Paper Scissors CLI game",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "rockpaperscissors": "./bin/index.js"
+  },
+  "scripts": {
+    "start": "node bin/index.js"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^7.5.1",
+    "chalk": "^4.1.2",
+    "commander": "^13.1.0"
+  }
+}
